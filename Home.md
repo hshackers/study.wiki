@@ -2,6 +2,12 @@
 
 The AP exams are less than a month away and *since the tests are the same nationwide*, it would be cool to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways.
 
+## Three Things
+
+1. **We are a community.** With that...
+1. **Don't be afraid to make mistakes.** _Only people who dare, try, and persevere, complete tasks and achieve success._ That's what we are here for. With that...
+1. **Practice makes perfect.** 
+
 ## Favorite the Group
 
 Ideally, you should add it to your favorites so that it shows up to the top of your sidebar/menu. :wink:
