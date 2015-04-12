@@ -4,11 +4,13 @@ The AP exams are less than a month away and *since the tests are the same nation
 
 **We ask that you commit at LEAST 1-2 hours :clock1:, twice a week :calendar: to studying** with your fellow HS Hackers on video. This only works if we have people commited!
 
+A full list of groups and info on creating your own can be found here: https://github.com/hshackers/study/wiki/Groups
+
 ## Things to keep in mind
 
 1. :busts_in_silhouette: **We are a community.** We are here to help each other.
 1. :100: **Practice makes perfect.** Don't be afraid to make mistakes.
-1. :mahjong: **Use your resources.** 
+1. :mahjong: **Use your resources.** Create a list and make use of everything.
 
 ## Favorite the Group
 
@@ -37,3 +39,6 @@ All of the real action will likely happen in the Events tab.
 1. RSVP as Going :green_heart: if you're totally sure or Maybe :yellow_heart: if you're unsure.
 
 Video calls will start 10 minutes prior to the listed start time to sort out any technical difficulties. :computer:
+
+Info on creating sessions and overflow can be found here: https://github.com/hshackers/study/wiki/Sessions
+
