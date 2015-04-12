@@ -26,7 +26,7 @@ If you feel like it, introduce yourself (especially if you are a mentor!) Tell u
 
 Need help with something, have something to share, want to study together, or have a suggestion on how we can study? Post it in the group! :pencil2:
 
-Posts should follow the [https://github.com/hshackers/docs/blob/master/guidelines.md](HS Hackers Guidelines) (TL;DR don't post crap, and don't be rude in comments.) :smile_cat: 
+**Posts should follow the [HS Hackers Guidelines](https://github.com/hshackers/docs/blob/master/guidelines.md)** (TL;DR don't post crap, and don't be rude in comments.) :smile_cat: 
 
 **Anyone** can post and create study sessions. :heavy_check_mark: 
 
