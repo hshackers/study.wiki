@@ -9,6 +9,8 @@
 - Study AP Calculus - https://www.facebook.com/groups/StudyAPCalc
 - Study AP Chemistry - https://www.facebook.com/groups/StudyAPChem
 
+For more demand information, please refer to this poll: https://www.facebook.com/groups/PennAppsHS/permalink/408820422653607/?qa_ref=qd
+
 ## Starting a Group
 
 For best results, a group should have **at least 10 committed members** and ideally a mentor who has taken the test in the past. It should also ideally be created no more than 60 days before a test.
