@@ -3,5 +3,5 @@
 * **[Groups](https://github.com/hshackers/study/wiki/Groups)**
 * **[Resources](https://github.com/hshackers/study/wiki/Resources)**
 
-Join HS Hackers on Facebook:
+### Join HS Hackers:
 https://facebook.com/groups/PennAppsHS
