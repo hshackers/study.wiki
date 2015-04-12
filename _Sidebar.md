@@ -5,4 +5,4 @@
 * **[Resources](https://github.com/hshackers/study/wiki/Resources)**
 
 ### Join HS Hackers:
-facebook.com/groups/PennAppsHS
+http://fb.com/groups/PennAppsHS
