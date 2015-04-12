@@ -1,27 +1,28 @@
 # Welcome!
 
-The AP exams are less than a month away and *since the tests are the same nationwide*, we thought that it would be beneficial to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways.
+The AP exams are less than a month away and *since the tests are the same nationwide*, we thought that it would be beneficial to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways. :watermelon: 
+
+**We ask that you commit at LEAST 1-2 hours :clock1:, twice a week :calendar: to studying** with your fellow HS Hackers on video. This only works if we have people commited!
 
 ## Things to keep in mind
 
-1. **We are a community.**
-1. **Don't be afraid to make mistakes.**
-1. **Practice makes perfect.**
+1. :busts_in_silhouette: **We are a community.** We are here to help each other.
+1. :100: **Practice makes perfect.** Don't be afraid to make mistakes.
 
 ## Favorite the Group
 
-Ideally, you should add it to your favorites so that it shows up to the top of your sidebar/menu. :wink:
+Ideally, you should add it to your favorites so that it shows up to the top of your sidebar/menu. :star:
 
 ![image](https://cloud.githubusercontent.com/assets/607807/7104487/a499ca3c-e0b2-11e4-913b-922ae0ade081.png) ![image](https://cloud.githubusercontent.com/assets/607807/7104490/ee7c002a-e0b2-11e4-8ca2-c5a6c07c813c.png)
 
-Ready to dive in?
-
 ## Introducing Yourself (optional)
 
-> This is a stub. Content should go here.
+If you feel like it, introduce yourself (especially if you are a mentor!) Tell us about what you're great at and ways we can help you. :wink: 
 
 ## Posting
 
-Posts should follow the [https://github.com/hshackers/docs/blob/master/guidelines.md](HS Hackers Guidelines) (TL;DR don't post crap, and don't be rude in comments.)
+Posts should follow the [https://github.com/hshackers/docs/blob/master/guidelines.md](HS Hackers Guidelines) (TL;DR don't post crap, and don't be rude in comments.) :smile_cat: 
 
-**Anyone** can post and create study sessions.
+**Anyone** can post and create study sessions. :heavy_check_mark: 
+
+## Joining Sessions
