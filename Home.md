@@ -4,9 +4,9 @@ The AP exams are less than a month away and *since the tests are the same nation
 
 ## Three Things
 
-1. **We are a community.** With that...
-1. **Don't be afraid to make mistakes.** _Only people who dare, try, and persevere, complete tasks and achieve success._ That's what we are here for. With that...
-1. **Practice makes perfect.** 
+1. **We are a community.**
+1. **Don't be afraid to make mistakes.**
+1. **Practice makes perfect.**
 
 ## Favorite the Group
 
