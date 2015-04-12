@@ -1,14 +1,22 @@
 Welcome to the study wiki!
 
-## Welcome!
+# Welcome!
 
-Ideally, you should add it to your favorites so that it shows up to the top of your sidebar/menu. 
+## Favorite the Group
+
+Ideally, you should add it to your favorites so that it shows up to the top of your sidebar/menu. :wink:
 
 ![image](https://cloud.githubusercontent.com/assets/607807/7104487/a499ca3c-e0b2-11e4-913b-922ae0ade081.png) ![image](https://cloud.githubusercontent.com/assets/607807/7104490/ee7c002a-e0b2-11e4-8ca2-c5a6c07c813c.png)
 
+Ready to dive in?
+
+## Introducing Yourself (optional)
+
+> This is a stub. Content should go here.
+
 ## Sessions
 
-Try to come up with a schedule for study sessions.
+Try to come up with a regular schedule for study sessions, keeping in mind that members are scattered in timezones across the United States.
 
 At minimum, you should have 2 meetings per week per 10 members.
 
@@ -16,9 +24,9 @@ To start a study sessions just create a Facebook event.
 
 ## Starting a Group
 
-For best results, a group should have **at least 10 committed members** and ideally a mentor who has taken the test in the past. It should also ideally be started no more than 60 days before a test.
+For best results, a group should have **at least 10 committed members** and ideally a mentor who has taken the test in the past. It should also ideally be created no more than 60 days before a test.
 
-When creating a group, it should be **Closed** and named **Study {{Class.Name}}**. URLs schemes should follow **https://www.facebook.com/groups/Study{{Class.Shorthand}}/**. You should pick an icon that is relevant to the group.
+When creating a group, it should be **Closed** and named **Study {{Class.Name}}**. URLs schemes should follow **https://www.facebook.com/groups/Study{{Class.Shorthand}}/**. You should pick an icon that is relevant to the group topic.
 
 Group descriptions should link to this repo at https://github.com/hshackers/study/.
 
