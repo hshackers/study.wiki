@@ -4,7 +4,7 @@ The AP exams are less than a month away and *since the tests are the same nation
 
 **We ask that you commit at LEAST 1-2 hours :clock1:, twice a week :calendar: to studying** with your fellow HS Hackers on video. This only works if we have people commited!
 
-> **A full list of groups and info on creating your own can be found here: https://github.com/hshackers/study/wiki/Groups**
+**A full list of groups and info on creating your own can be found here: https://github.com/hshackers/study/wiki/Groups**
 
 ## Things to keep in mind
 
@@ -32,7 +32,7 @@ Posts should follow the [https://github.com/hshackers/docs/blob/master/guideline
 
 ## Joining Sessions
 
-All of the real action will likely happen in the Events tab.
+All of the real action will happen in study sessions under the Events tab.
 
 1. Check the **Events** tab.
 1. Click an event you're interested in joining.
@@ -40,5 +40,8 @@ All of the real action will likely happen in the Events tab.
 
 Video calls will start 10 minutes prior to the listed start time to sort out any technical difficulties. :computer:
 
-> **Info on creating sessions and handling overflow can be found here: https://github.com/hshackers/study/wiki/Sessions**
+## [Creating Sessions](https://github.com/hshackers/study/wiki/Sessions)
 
+The community is encouraged to create study sessions. :+1: 
+
+**More info can be found here: https://github.com/hshackers/study/wiki/Sessions**
