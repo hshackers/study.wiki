@@ -50,6 +50,10 @@ You can always try something new, don't be afraid to experiment:
 
 ![image](https://cloud.githubusercontent.com/assets/607807/7104622/6003b2ca-e0bc-11e4-82ec-84a7153a0e65.png)
 
+## Overflow
+
+If a Google+ Hangout is full, start a new hangout and post it to the group wall. 1-2 people in an existing full hangout are encouraged to join the new hangout.
+
 # Groups
 
 ## Starting a Group
