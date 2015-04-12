@@ -12,7 +12,7 @@ For best results, a group should have **at least 10 committed members** and idea
 
 When creating a group, it should be **Closed** and named **Study {{Class.Name}}**. URLs schemes should follow **https://www.facebook.com/groups/Study{{Class.Shorthand}}/**. You should pick an icon that is relevant to the group topic.
 
-Group descriptions should link to this repo at https://github.com/hshackers/study/.
+Group descriptions should link to this repo at https://github.com/hshackers/study/Wiki.
 
 ## Leaving a Group
 
