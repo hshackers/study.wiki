@@ -1,6 +1,6 @@
-Welcome to the study wiki!
-
 # Welcome!
+
+The AP exams are less than a month away and *since the tests are the same nationwide*, it would be cool to form study groups of high schoolers from across the country so that we can learn, share, and cultivate from each other in new ways.
 
 ## Favorite the Group
 
