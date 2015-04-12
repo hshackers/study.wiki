@@ -1,4 +1,4 @@
-# Welcome!
+## Welcome!
 
 The AP exams are less than a month away and *since the tests are the same nationwide*, we thought that it would be beneficial to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways. :watermelon: 
 
@@ -8,6 +8,7 @@ The AP exams are less than a month away and *since the tests are the same nation
 
 1. :busts_in_silhouette: **We are a community.** We are here to help each other.
 1. :100: **Practice makes perfect.** Don't be afraid to make mistakes.
+1. :mahjong: **Use your resources.** 
 
 ## Favorite the Group
 
@@ -21,8 +22,18 @@ If you feel like it, introduce yourself (especially if you are a mentor!) Tell u
 
 ## Posting
 
+Need help with something, have something to share, want to study together, or have a suggestion on how we can study? Post it in the group! :pencil2:
+
 Posts should follow the [https://github.com/hshackers/docs/blob/master/guidelines.md](HS Hackers Guidelines) (TL;DR don't post crap, and don't be rude in comments.) :smile_cat: 
 
 **Anyone** can post and create study sessions. :heavy_check_mark: 
 
 ## Joining Sessions
+
+All of the real action will likely happen in the Events tab.
+
+1. Check the **Events** tab.
+1. Click an event you're interested in joining.
+1. RSVP as Going :green_heart: if you're totally sure or Maybe :yellow_heart: if you're unsure.
+
+Video calls will start 10 minutes prior to the listed start time to sort out any technical difficulties. :computer:
