@@ -18,13 +18,17 @@ Ready to dive in?
 
 Posts should follow the [https://github.com/hshackers/docs/blob/master/guidelines.md](HS Hackers Guidelines) (TL;DR don't post crap, and don't be rude in comments.)
 
+**Anyone** can post and create study sessions.
+
 # Go Study
 
+## Frequency
+
+Try to come up with a regular schedule for study sessions, keeping in mind that members are scattered in timezones across the United States. It's probably a good idea to create study 
+
+At minimum, you should have 2 meetings per week per 10 members. Larger groups of 50+ members
+
 ## Setting up Study Sessions
-
-Try to come up with a regular schedule for study sessions, keeping in mind that members are scattered in timezones across the United States.
-
-At minimum, you should have 2 meetings per week per 10 members.
 
 To start a study sessions just create a Facebook event.
 
