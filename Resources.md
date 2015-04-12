@@ -1,4 +1,4 @@
-This is the general resource compilation! Feel free to create your own wiki page for your group.
+This is the general resource compilation! Feel free to create your own wiki page for your group titled Study {{Group Name}}.
 
 ## Study Guides
 
