@@ -14,6 +14,8 @@ When creating a group, it should be **Closed** and named **Study {{Class.Name}}*
 
 Group descriptions should link to this repo at https://github.com/hshackers/study/wiki.
 
+Each group will also have their own Resources page in the wiki.
+
 ## Leaving a Group
 
 You are more than welcome to unfavorite/leave a group once you have your exams out of the way. If you want to stay to mentor next year... :santa: 
