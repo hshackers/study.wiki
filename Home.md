@@ -2,7 +2,7 @@
 
 The AP exams are less than a month away and *since the tests are the same nationwide*, we thought that it would be beneficial to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways.
 
-## Three Things
+## Things to keep in mind
 
 1. **We are a community.**
 1. **Don't be afraid to make mistakes.**
