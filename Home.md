@@ -1,6 +1,6 @@
 # Welcome!
 
-The AP exams are less than a month away and *since the tests are the same nationwide*, it would be cool to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways.
+The AP exams are less than a month away and *since the tests are the same nationwide*, we thought that it would be beneficial to bring high schoolers from across the country into diverse study groups so that we can learn, share, and cultivate from each other in new ways.
 
 ## Three Things
 
