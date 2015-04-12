@@ -1,6 +1,18 @@
 Welcome to the study wiki!
 
-# Groups
+## Welcome!
+
+Ideally, you should add it to your favorites so that it shows up to the top of your sidebar/menu. 
+
+![image](https://cloud.githubusercontent.com/assets/607807/7104487/a499ca3c-e0b2-11e4-913b-922ae0ade081.png) ![image](https://cloud.githubusercontent.com/assets/607807/7104490/ee7c002a-e0b2-11e4-8ca2-c5a6c07c813c.png)
+
+## Sessions
+
+Try to come up with a schedule for study sessions.
+
+At minimum, you should have 2 meetings per week per 10 members.
+
+To start a study sessions just create a Facebook event.
 
 ## Starting a Group
 
