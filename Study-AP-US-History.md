@@ -2,5 +2,5 @@
 
 ## Resources
 
-- https://apstudent.collegeboard.org/apcourse/ap-united-states-history - APUSH Homepage
+- https://apstudent.collegeboard.org/apcourse/ap-united-states-history - :house:
 - http://apush5.weebly.com/ - Created by a Penn Student when he was in high school
