@@ -1,6 +1,10 @@
 ## List of Groups
 
-- [Study AP Computer Science](https://www.facebook.com/groups/StudyAPCS/)
+- Study SATs - https://www.facebook.com/groups/StudySATs
+- Study AP Computer Science - https://www.facebook.com/groups/StudyAPCS
+- Study AP United States History - https://www.facebook.com/groups/StudyAPUSH
+- Study AP Calculus - https://www.facebook.com/groups/StudyAPCalc
+- Study AP Chemistry - https://www.facebook.com/groups/StudyAPChem
 
 ## Starting a Group
 
@@ -9,3 +13,7 @@ For best results, a group should have **at least 10 committed members** and idea
 When creating a group, it should be **Closed** and named **Study {{Class.Name}}**. URLs schemes should follow **https://www.facebook.com/groups/Study{{Class.Shorthand}}/**. You should pick an icon that is relevant to the group topic.
 
 Group descriptions should link to this repo at https://github.com/hshackers/study/.
+
+## Leaving a Group
+
+You are more than welcome to unfavorite/leave a group once you have your exams out of the way. If you want to stay to mentor next year... :santa: 
