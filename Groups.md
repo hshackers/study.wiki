@@ -3,6 +3,9 @@
 - Study SATs - https://www.facebook.com/groups/StudySATs
 - Study AP Computer Science - https://www.facebook.com/groups/StudyAPCS
 - Study AP United States History - https://www.facebook.com/groups/StudyAPUSH
+
+## List of high demand groups that don't exist (yet)
+
 - Study AP Calculus - https://www.facebook.com/groups/StudyAPCalc
 - Study AP Chemistry - https://www.facebook.com/groups/StudyAPChem
 
