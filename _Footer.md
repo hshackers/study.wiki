@@ -9,4 +9,4 @@ Feel free to open an issue.
 
 You're done! It's that easy.
 
-NOTE: Anyone can edit this wiki page, but TL;DR - don't be a jerk.
+NOTE: Anyone can edit this wiki page, but TL;DR - **don't be a jerk**.
