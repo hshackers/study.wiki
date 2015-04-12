@@ -10,7 +10,7 @@ The AP exams are less than a month away and *since the tests are the same nation
 
 1. :busts_in_silhouette: **We are a community.** We are here to help each other.
 1. :100: **Practice makes perfect.** Don't be afraid to make mistakes.
-1. :mahjong: **Use your resources.** Create a list and make use of everything.
+1. :mahjong: **Use your [resources](https://github.com/hshackers/study/wiki/Resources).** Create a list and make use of everything.
 
 ## Favorite the Group
 
