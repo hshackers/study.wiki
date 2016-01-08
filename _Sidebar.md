@@ -4,5 +4,5 @@
 * **[Sessions](https://github.com/hshackers/study/wiki/Sessions)**
 * **[Resources](https://github.com/hshackers/study/wiki/Resources)**
 
-### Join HS Hackers:
+### Join High School Hackers:
 http://fb.com/groups/PennAppsHS
